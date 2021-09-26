@@ -16,7 +16,7 @@ const Sidecart = (props) => {
             <h2>Tax : {tax}</h2>
             <h2>Total Cost: ${total}</h2>
             <ul>           {
-                cart.map(person => <li> {person.name}) </li>)
+                cart.map(person => <li> {person.name} </li>)
             }
             </ul>
         </div>
