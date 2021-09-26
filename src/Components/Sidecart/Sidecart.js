@@ -12,6 +12,10 @@ const Sidecart = (props) => {
         <div>
             <h3><i class="fas fa-user-check"></i> Person Added : {cart.length}</h3>
             <h2>Total Cost: ${total}</h2>
+            <ul>           {
+                cart.map(person => <li> {person.name}) </li>)
+            }
+            </ul>
         </div>
     );
 };
