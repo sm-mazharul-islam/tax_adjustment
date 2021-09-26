@@ -1,9 +1,16 @@
 import React, { useEffect, useState } from 'react';
 import Person from '../Persons/Person';
+import Sidecart from '../Sidecart/Sidecart';
 
 const Cart = () => {
     const [persons, setPerson] = useState([])
-
+    // cart a add korar jonno state
+    const [cart, setCart] = useState([])
+    const handleAddPerson = (person) => {
+        const newPerson = [...cart, person]
+        console.log(newPerson)
+        setCart(newPerson)
+    }
 
     useEffect(() => {
         fetch("/fakePerson.json")
@@ -19,9 +26,13 @@ const Cart = () => {
                         {
                             persons.map(person =>
 
+
                                 <Person
                                     person={person}
-                                ></Person>
+                                    handleAddPerson={handleAddPerson}
+                                >
+
+                                </Person>
                             )
                         }
 
@@ -32,6 +43,10 @@ const Cart = () => {
                 </div>
                 <div className="col-md-3">
                     {/* akhane amra card calculation korbo  */}
+                    <Sidecart
+                        cart={cart}
+
+                    ></Sidecart>
 
                 </div>
 

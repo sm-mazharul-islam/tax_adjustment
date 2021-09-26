@@ -20,7 +20,7 @@ const Person = (props) => {
                         <h5>Company: {company}</h5>
                         <h6>Gender: {gender}</h6>
                         <h6>Honorarium:${honorarium}</h6>
-                        <button className="btn btn-info">{element} Click Me</button>
+                        <button onClick={() => props.handleAddPerson(props.person)} className="btn btn-info">{element} Click Me</button>
                     </div>
 
                 </div>
