@@ -28,6 +28,7 @@ const Cart = () => {
 
 
                                 <Person
+
                                     person={person}
                                     handleAddPerson={handleAddPerson}
                                 >
